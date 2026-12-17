@@ -73,7 +73,7 @@ let defaultMenu = {
     { id: 25, name: "نص مندي رزمندي", price: 25, category: "مندي" },
     { id: 26, name: "حبة مندي مثلوثه", price: 50, category: "مندي" },
     { id: 27, name: "نص مندي مثلوثه", price: 25, category: "مندي" },
-    { id: 28, name: "نص مندي سادة", price: 25, category: "مندي" },
+    { id: 28, name: "نص مندي سادة", price: 20, category: "مندي" },
     { id: 29, name: "ربع دجاج مندي", price: 15, category: "مندي" },
 
     // القسم الرابع
